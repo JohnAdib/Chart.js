@@ -1,0 +1,6 @@
+---
+name: Chart.js category grid offsets
+description: Compare the original and fixed offset grid lines as category labels are skipped.
+normalize_css: no
+load_type: d
+

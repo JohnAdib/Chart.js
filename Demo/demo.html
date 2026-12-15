@@ -1,0 +1,17 @@
+<label>Tick labels
+  <select id="tick-labels">
+    <option value="auto">Automatic skipping</option>
+    <option value="callback">Hide every other label</option>
+    <option value="all">Show all labels</option>
+  </select>
+</label>
+<label>Chart width
+  <input id="chart-width" type="range" min="280" max="620" value="300">
+  <output id="width-value">300 px</output>
+</label>
+<div class="comparison">
+  <section><h2>Before</h2><canvas id="before" aria-label="Grid lines before the fix"></canvas><output id="before-result"></output></section>
+  <section><h2>After</h2><canvas id="after" aria-label="Grid lines after the fix"></canvas><output id="after-result"></output></section>
+</div>
+<p id="status" role="status">Loading charts…</p>
+

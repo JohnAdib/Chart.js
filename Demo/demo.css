@@ -1,0 +1,9 @@
+body { margin: 16px; color: #172335; font: 14px system-ui, sans-serif; }
+label { display: inline-flex; align-items: center; gap: 8px; margin: 0 16px 12px 0; }
+.comparison { display: flex; flex-wrap: wrap; gap: 18px; }
+section { overflow-x: auto; max-width: 100%; }
+h2 { margin: 0 0 6px; font-size: 16px; }
+canvas { display: block; background: white; }
+section output { display: block; margin-top: 6px; color: #425469; }
+#status { margin: 10px 0 0; color: #425469; }
+
